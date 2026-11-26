@@ -9,4 +9,11 @@ public interface IVehiculeService {
     void deleteVehicule(Long id);
     Vehicule retrieveVehicule(Long id);
     Set<Vehicule> retrieveAllVehicules();
+
+    // Affectation ManyToOne
+    Vehicule affecterVehicule(Long idVehicule, Long idAgence);
+
+    // Affectation / Désaffectation ManyToMany
+    Vehicule affecterEquipement(Long idVehicule, Long idEquipement);
+    Vehicule desaffecterEquipement(Long idVehicule, Long idEquipement);
 }
